@@ -2,4 +2,7 @@
 <qualifiedTypeNameHistroy>
     <fullyQualifiedTypeName name="org.openqa.selenium.support.PageFactory"/>
     <fullyQualifiedTypeName name="Locators.Page1Objects"/>
+    <fullyQualifiedTypeName name="Browser.loginBrowser"/>
+    <fullyQualifiedTypeName name="Browser.AlertClass"/>
+    <fullyQualifiedTypeName name="page.Forget"/>
 </qualifiedTypeNameHistroy>

@@ -2,6 +2,8 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="/home/labuser/eclipse-workspace/Rediff"/>
+			<item value="/home/labuser/eclipse-workspace/PFCCucumberAllure"/>
 			<item value="/home/labuser/eclipse-workspace/RediffProject"/>
 		</list>
 		<list key="projectNameTemplate">
@@ -45,11 +47,15 @@
 	</section>
 	<section name="MavenProjectWizardArtifactPage">
 		<list key="groupId">
+			<item value="com.testing"/>
+			<item value="com.assessment"/>
 			<item value="com.sample"/>
 		</list>
 		<list key="name">
 		</list>
 		<list key="artifactId">
+			<item value="AlertHandle"/>
+			<item value="Rediff"/>
 			<item value="SeleniumProject"/>
 		</list>
 		<list key="projectNameTemplate">
