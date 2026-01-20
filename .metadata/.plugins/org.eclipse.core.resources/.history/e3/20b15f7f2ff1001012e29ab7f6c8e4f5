@@ -1,0 +1,8 @@
+import Browser.browser;
+
+public class BrowserTest {
+	public static void main(String[] args) {
+		
+	}
+
+}

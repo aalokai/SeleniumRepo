@@ -1,0 +1,5 @@
+Feature: Check Title of the Application
+	Scenario: Check Logo
+		Given Open the browser
+		When User will enter the URL
+		Then User verifies the "Rediff.com: News | Rediffmail | Stock Quotes | Rediff Gurus" title

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="demo1.feature" launch_config_name="demo1.feature" started="0" failures="0" errors="0" ignored="0" startTime="2026-01-16T12:15:33.371084740Z">
+  <testsuite name="Check Title of the Application" incomplete="true" displayname="Check Title of the Application" data="">
+    <testsuite name="[c32dc5af-5f5f-41a3-b8bf-2b4d249338ad]" incomplete="true" displayname="Check Logo" data="Envelope{attachment=null, gherkinDocument=null, hook=null, meta=null, parameterType=null, parseError=null, pickle=null, suggestion=null, source=null, stepDefinition=null, testCase=TestCase{id=edd1e03a-d0ee-4572-9417-99af10b45132, pickleId=56704c5c-8d86-44d4-bc31-cc29228bbb43, testSteps=[], testRunStartedId=null}, testCaseFinished=null, testCaseStarted=null, testRunFinished=null, testRunStarted=null, testStepFinished=null, testStepStarted=null, testRunHookStarted=null, testRunHookFinished=null, undefinedParameterType=null}"/>
+  </testsuite>
+</testrun>

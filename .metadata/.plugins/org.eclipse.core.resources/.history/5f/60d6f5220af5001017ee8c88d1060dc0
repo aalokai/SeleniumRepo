@@ -1,0 +1,14 @@
+package TestRunner;
+
+import io.cucumber.testng.AbstractTestNGCucumberTests;
+import io.cucumber.testng.CucumberOptions;
+
+@CucumberOptions(
+		features="src//test//resource//Feature",
+				glue= {"StepDefinition"},
+				plugin= {"preety","html:target/htmlreports.html"})
+
+	
+	public class TestRunner extends AbstractTestNGCucumberTests{
+		
+	}

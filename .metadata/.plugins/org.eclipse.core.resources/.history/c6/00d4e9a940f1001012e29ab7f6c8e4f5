@@ -1,0 +1,14 @@
+package TestCase;
+
+import Browser.browser;
+
+public class BrowserTest {
+	public static void main(String[] args) throws Exception {
+		browser.openBrowser();
+		browser.navigate("Rediff.com: News | Rediffmail | Stock Quotes | Rediff Gurus");
+		browser.closeBrowser();
+		
+		
+	}
+
+}

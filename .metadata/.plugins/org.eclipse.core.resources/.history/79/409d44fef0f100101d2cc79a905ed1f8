@@ -1,0 +1,24 @@
+package Locators;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.PageFactory;
+
+import Browser.browser;
+
+public class Page1Objects extends browser {
+	
+	
+	@FindBy(xpath="/html/body/div[1]/div/div[2]")
+	WebElement logo;
+	
+	@FindBy(tagName="a")
+	List<WebElement> createAccount;
+	
+	
+	
+}

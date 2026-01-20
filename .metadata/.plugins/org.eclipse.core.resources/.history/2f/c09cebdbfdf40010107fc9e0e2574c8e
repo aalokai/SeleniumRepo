@@ -1,0 +1,53 @@
+package StepDefinition;
+
+import io.cucumber.java.en.Given;
+import io.cucumber.java.en.Then;
+import io.cucumber.java.en.When;
+
+public class demo1 {
+	@Given("Open the browser")
+	public void open_the_browser() {
+		
+	}
+
+	@When("User enters the URL")
+	public void user_enters_the_url() {
+		
+	}
+
+	@Then("User verifies the {string} title")
+	public void user_verifies_the_title(String string) {
+		
+	}
+
+	@When("Enter username'Apple'")
+	public void enter_username_apple() {
+		
+	}
+
+	@When("Enter username'Banana'")
+	public void enter_username_banana() {
+		
+	}
+
+	@When("Enter username'Appple123454321'")
+	public void enter_username_appple123454321() {
+		
+	}
+
+	@Then("User verifies the result")
+	public void user_verifies_the_result() {
+		
+	}
+
+	@When("Enter username'Banana123454321'")
+	public void enter_username_banana123454321() {
+		
+	}
+
+
+
+}
+
+
+//copy here step definition after generating
